@@ -3,3 +3,6 @@ def Add(a,b):
 
 def subTract(a,b):
     return a - b
+
+def mutiply(a,b):
+    return a * b
